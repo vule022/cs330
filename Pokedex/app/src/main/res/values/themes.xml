@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bazna tema aplikacije. Stvarni izgled (boje, tipografija) definiše
+         Jetpack Compose Material 3 tema (vidi ui/theme). Ova tema služi samo
+         dok se Compose ne učita i da bi Activity imao validan android:theme. -->
+    <style name="Theme.Pokedex" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#B71C1C</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+    </style>
+</resources>
