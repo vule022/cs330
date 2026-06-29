@@ -1,0 +1,11 @@
+{
+  "restorani": [
+    { "id": 1, "naziv": "Tri Sesira", "lokacija": "Skadarlija, Beograd", "tipKuhinje": "Domaca" },
+    { "id": 2, "naziv": "Salas 137", "lokacija": "Cenej, Novi Sad", "tipKuhinje": "Vojvodjanska" },
+    { "id": 3, "naziv": "Lorenzo & Kakalamba", "lokacija": "Vracar, Beograd", "tipKuhinje": "Italijanska" },
+    { "id": 4, "naziv": "Iguana", "lokacija": "Dorcol, Beograd", "tipKuhinje": "Meksicka" },
+    { "id": 5, "naziv": "Sushi Bar", "lokacija": "Centar, Nis", "tipKuhinje": "Japanska" },
+    { "id": 6, "naziv": "Zlatni Bor", "lokacija": "Zlatibor", "tipKuhinje": "Roastilj" },
+    { "id": 7, "naziv": "Mala Gostiona", "lokacija": "Subotica", "tipKuhinje": "Madjarska" }
+  ]
+}
